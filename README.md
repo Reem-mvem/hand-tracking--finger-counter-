@@ -1,6 +1,6 @@
 ## Hand Tracking & Finger Count (OpenCV + MediaPipe)
 
-A minimal project that tracks a hand from your webcam and counts how many fingers are up in real time. Built with OpenCV and MediaPipe. Clean, small, and to the point.
+A minimal project that tracks a hand from your webcam and counts how many fingers are up in real time. Built with OpenCV and MediaPipe.
 
 ### What it does
 
